@@ -22,10 +22,10 @@ Add a method view_student_info() in the Student class to display the details of 
 
 7. Menu System
 Create a menu-driven system with the following options:
-1. View All Students
-2. Enroll Student
-3. Drop Student
-4. Exit
+. View All Students
+. Enroll Student
+. Drop Student
+. Exit
 Handle the user’s choice using input prompts.
 
 8. Error Handling
